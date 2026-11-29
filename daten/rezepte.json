@@ -2416,6 +2416,23 @@
     "protein": "Geflügel",
     "zeitkategorie": "30–60 Min",
     "zeit": "ca 45 Min",
-    "schwierigkeit": "Mittel"
+    "schwierigkeit": "Mittel",
+    "portionen": "2 Personen",
+    "serie": "Austrian Classics in under 60 seconds",
+    "zutaten": [
+      {
+        "gruppe": "Backhendl",
+        "liste": [
+          "1 ganzes Huhn",
+          "70g Mehl",
+          "100g Semmelbrösel",
+          "2 Eier",
+          "200g Butterschmalz",
+          "2L Öl",
+          "Salz, Pfeffer"
+        ]
+      },
+      {}
+    ]
   }
 ]
