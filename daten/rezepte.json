@@ -2359,5 +2359,51 @@
       }
     ],
     "tipp": "Kalte Butter am ende in die Mitte des Tellers setzen"
+  },
+  {
+    "titel": "Pariser Schnitzel",
+    "teaser": "Leichtere Variante des Wiener Schnitzels",
+    "datum": "2026-11-22",
+    "bild": "/bilder/Bildschirmfoto 2026-11-29 um 21.43.06.png",
+    "instagram": "https://www.instagram.com/p/DgCUnr0oHJl/",
+    "hauptkategorie": "Österreichische Klassiker",
+    "gang": "Hauptgerichte",
+    "protein": "Schwein",
+    "zeitkategorie": "30–60 Min",
+    "zeit": "ca. 45 Min",
+    "schwierigkeit": "Mittel",
+    "portionen": "2 Personen",
+    "serie": "Austrian Classics under 60 seconds",
+    "zutaten": [
+      {
+        "gruppe": "Pariser Schnitzel",
+        "liste": [
+          "500g Schweins oder Kalbsschnitzel",
+          "3 Eier",
+          "20g Mehl ",
+          "Salz, Pfeffer"
+        ]
+      },
+      {
+        "gruppe": "Petersilienerdäpfel",
+        "liste": [
+          "500g Festkochende Kartoffeln",
+          "80g kalte Butter",
+          "1 Bund Petersilie",
+          "500ml Gemüsesuppe"
+        ]
+      }
+    ],
+    "schritte": [
+      {
+        "titel": "Schnitzel",
+        "text": "Schweins/Kalbsschnitzel dünn klopfen (dünner als bei mir darfs sein :) danach salzen, mehlieren und mit Ei bedecken. In einer heißen Butter/Öl Mischung herausbacken unter STÄNDIGEM schwenken."
+      },
+      {
+        "titel": "Petersilienerdäpfel",
+        "text": "Geschälte speckige Erdäpfel mit einwenig Gemüsesuppe garen, wenn zu wenig Flüssigkeit vorhanden ist immer nachkippen. Bis die Erdäpfel gar sind. Dann mit kalter Butter aufmontieren und Petersilie dazu"
+      }
+    ],
+    "tipp": "Die Kartoffel direkt in der Suppe kochen!"
   }
 ]
