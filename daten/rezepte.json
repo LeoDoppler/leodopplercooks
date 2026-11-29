@@ -2432,7 +2432,16 @@
           "Salz, Pfeffer"
         ]
       },
-      {}
+      {
+        "gruppe": "Gurken-Rahm-Salat",
+        "liste": [
+          "1 Gurke",
+          "150g Rahmjoghurt",
+          "50g Sauerrahm",
+          "1 Zitrone",
+          "10g Kresse oder Dille"
+        ]
+      }
     ]
   }
 ]
