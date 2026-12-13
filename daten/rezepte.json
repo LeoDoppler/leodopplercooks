@@ -2310,13 +2310,16 @@
     "serie": "Austrian Classics in under 60 seconds",
     "zutaten": [
       {
-        "gruppe": "Grießkoch"
+        "gruppe": "Grießkoch",
+        "liste": [
+          "500ml Milch 100g Grieß 30g Butter 1 EL Vanille Salz 10g Kakao"
+        ]
       }
     ],
     "schritte": [
       {
         "titel": "Grießkoch",
-        "text": "500ml Milch\n100g Grieß\n30g Butter\n1 EL Vanille\nSalz\n10g Kakao"
+        "text": "Milch aufkochen, Grieß einrühren, Vanille und Butte dazu. Wenn er weich und cremig ist anrichte. Butter drauf und ordentlich Kakao"
       }
     ],
     "tipp": "Kalte Butter am ende in die Mitte des Tellers setzen"
