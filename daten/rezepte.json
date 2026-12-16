@@ -2464,6 +2464,25 @@
     "zeit": "ca 45 Min",
     "schwierigkeit": "Mittel",
     "portionen": "4 Personen",
-    "serie": "Austrian Classics in under 60 seconds"
+    "serie": "Austrian Classics in under 60 seconds",
+    "zutaten": [
+      {
+        "gruppe": "Serviettenknödel",
+        "liste": [
+          "250g Semmelwürfel",
+          "50g geschmolzene Butter",
+          "3 ganze Eier M",
+          "200ml Milch",
+          "1 Bund Petersilie",
+          "50g Butter Kalt"
+        ]
+      }
+    ],
+    "schritte": [
+      {
+        "titel": "Serviettenknödel",
+        "text": "Butter schmelzen und dann alle Zutaten vermengen. 20min Stehen lassen"
+      }
+    ]
   }
 ]
