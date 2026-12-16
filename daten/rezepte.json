@@ -2428,6 +2428,21 @@
     "zeit": "ca. 25 Min",
     "schwierigkeit": "Einfach",
     "portionen": "2",
-    "serie": "Austrian Classics Christmas Edition"
+    "serie": "Austrian Classics Christmas Edition",
+    "zutaten": [
+      {
+        "gruppe": "zutaten",
+        "liste": [
+          "250g Mehl Universal",
+          "1 Ei",
+          "2 Dotter",
+          "80g Sauerrahm",
+          "80g Spinat (gekocht/passiert)",
+          "Salz, Muskat, Pfeffer",
+          "50g Butter",
+          "30g Parmesan/Pecorino"
+        ]
+      }
+    ]
   }
 ]
