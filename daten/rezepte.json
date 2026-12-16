@@ -2452,5 +2452,18 @@
       }
     ],
     "tipp": "Am besten zu Wild oder Huhn genießen"
+  },
+  {
+    "titel": "Serviettenknödel",
+    "teaser": "Die perfekte Beilage ",
+    "datum": "2026-12-17",
+    "hauptkategorie": "Österreichische Klassiker",
+    "gang": "Hauptgerichte",
+    "protein": "Vegetarisch",
+    "zeitkategorie": "30–60 Min",
+    "zeit": "ca 45 Min",
+    "schwierigkeit": "Mittel",
+    "portionen": "4 Personen",
+    "serie": "Austrian Classics in under 60 seconds"
   }
 ]
