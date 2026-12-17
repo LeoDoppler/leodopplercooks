@@ -2486,5 +2486,30 @@
       }
     ],
     "tipp": "in Butter anbraten :)"
+  },
+  {
+    "titel": "Warmer Krautsalat",
+    "teaser": "Perfekte beilage in der Weihnachtszeit, wenn es einmal etwas anderes als Rotkraut sein soll.",
+    "datum": "2026-12-18",
+    "hauptkategorie": "Österreichische Klassiker",
+    "gang": "Salate & Vorspeisen",
+    "protein": "Schwein",
+    "zeitkategorie": "Unter 30 Min",
+    "zeit": "ca 20 Min",
+    "schwierigkeit": "Einfach",
+    "portionen": "4 Personen",
+    "serie": "Austrian Classics in under 60 seconds",
+    "zutaten": [
+      {
+        "gruppe": "Krautsalat",
+        "liste": [
+          "600g Weißkraut",
+          "250ml Gemüsesuppe",
+          "2 EL Kümmel",
+          "1 EL Hespiridenessig",
+          "100g Speck"
+        ]
+      }
+    ]
   }
 ]
