@@ -2509,15 +2509,17 @@
           "1 EL Hespiridenessig",
           "130g Speck",
           "30g kalte Butter",
-          "10g Butter"
+          "10g Schweineschmalz",
+          "1 El Zucker"
         ]
       }
     ],
     "schritte": [
       {
         "titel": "Krautsalat",
-        "text": "Kraut schneiden und einsalzen, währenddessen geschnittene Zwiebel mit 80g Speck in Butter anschwitzen. Kümmel dazu auf niedrigerer Hitze und Weißkraut ebenfalls beimengen. Restlichen Speck knusprig anbraten. Wenn das Weißkraut fast fertig gegart ist nach so circa 15 Minuten, kalte Butter beimengen. Fertig ist der Krautsalat. Anrichten und knusprigen Speck drauf!"
+        "text": "Kraut schneiden und einsalzen, währenddessen geschnittene Zwiebel mit 80g Speck in Schmalz anschwitzen. Kümmel und Zucker dazu auf niedrigerer Hitze und Weißkraut ebenfalls beimengen. Restlichen Speck knusprig anbraten. Wenn das Weißkraut fast fertig gegart ist nach so circa 15 Minuten, kalte Butter beimengen. Fertig ist der Krautsalat. Anrichten und knusprigen Speck drauf!"
       }
-    ]
+    ],
+    "tipp": "Nicht zu lange kochen, er soll ja noch einen Biss haben."
   }
 ]
