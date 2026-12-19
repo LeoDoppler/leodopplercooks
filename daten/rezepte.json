@@ -2522,5 +2522,39 @@
       }
     ],
     "tipp": "Nicht zu lange kochen, er soll ja noch einen Biss haben."
+  },
+  {
+    "titel": "Karfiol",
+    "teaser": "Allerlei Karfiol",
+    "datum": "2026-12-20",
+    "hauptkategorie": "Österreichische Klassiker",
+    "gang": "Hauptgerichte",
+    "protein": "Vegetarisch",
+    "zeitkategorie": "30–60 Min",
+    "zeit": "ca. 45 Min",
+    "schwierigkeit": "Mittel",
+    "portionen": "2 Personen",
+    "serie": "Austrian Classics in under 60 seconds",
+    "zutaten": [
+      {
+        "gruppe": "Karfiol",
+        "liste": [
+          "500g Karfiol im Ganzen",
+          "10 ml Olivenöl",
+          "30 ml Schlagobers",
+          "20g eiskalte Butter",
+          "Salz und Pfeffer"
+        ]
+      },
+      {
+        "gruppe": "Butterbrösel",
+        "liste": [
+          "50g Butterschmalz",
+          "100g Pankobrösel oder Semmelbrösel",
+          "4-6 Sardellenfilets",
+          "20g Petersilie"
+        ]
+      }
+    ]
   }
 ]
