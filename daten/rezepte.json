@@ -2554,6 +2554,23 @@
           "4-6 Sardellenfilets",
           "20g Petersilie"
         ]
+      },
+      {
+        "gruppe": "Kapern",
+        "liste": [
+          "50g Kapern trockengetupft",
+          "Öl zum Fritieren"
+        ]
+      },
+      {
+        "gruppe": "Ei-Vinegret",
+        "liste": [
+          "2 Eier",
+          "20ml Olivenöl",
+          "Salz, Pfeffer",
+          "10ml Essig",
+          "20g Schnittlauch"
+        ]
       }
     ]
   }
