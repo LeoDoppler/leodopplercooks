@@ -2600,6 +2600,26 @@
           "1 TL Backpulver",
           "2 EL Kakao"
         ]
+      },
+      {
+        "gruppe": "Rum-Rosinen",
+        "liste": [
+          "80g Rosinen",
+          "100 ml Rum",
+          "50g Zucker",
+          "100 ml Wasser"
+        ]
+      },
+      {
+        "gruppe": "Vanillecreme",
+        "liste": [
+          "700 ml Milch",
+          "1,5 Packungen Vanillepuddingpulver",
+          "70 Zucker"
+        ]
+      },
+      {
+        "gruppe": "Meersalz Schokoladensauce"
       }
     ]
   }
