@@ -2619,7 +2619,17 @@
         ]
       },
       {
-        "gruppe": "Meersalz Schokoladensauce"
+        "gruppe": "Meersalz Schokoladensauce",
+        "liste": [
+          "150g Dunkle Schokolade",
+          "100 ml Obers"
+        ]
+      },
+      {
+        "gruppe": "Haselnuss Topping",
+        "liste": [
+          "100g Haselnüsse"
+        ]
       }
     ]
   }
