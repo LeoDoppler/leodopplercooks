@@ -2695,6 +2695,17 @@
           "1 Zitrone"
         ]
       }
-    ]
+    ],
+    "schritte": [
+      {
+        "titel": "Gebackener Karpfen",
+        "text": "Das Karpfenfilet trocken tupfen und ordentlich einsalzen, Eier aufschlagen, Mehl und Brösel würzen. Dann den Fisch zuerst ins Mehl, dann Eier und zuletzt in die Brösel. In Butterschmalz Goldbraun backen."
+      },
+      {
+        "titel": "Rote-Rüben Salat",
+        "text": "Rohe Rote Rüben in Alufolie für min 45-60 Minuten im Ofen Weichgaren, oder fertig gekochte kaufen (Schmeckt aber weniger nach Rübe). Danach die Rübe in Würfel schneiden. Jetzt Sauerrahm, Mayo, Kren und Zitrone vermischen und abschmecken. Danach die Rüben dazu."
+      }
+    ],
+    "tipp": "Frischer Kren und rohe Rote rüben :)"
   }
 ]
