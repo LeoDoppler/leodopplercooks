@@ -2733,7 +2733,13 @@
         ]
       },
       {
-        "gruppe": "Weinchateau"
+        "gruppe": "Weinchateau",
+        "liste": [
+          "250 ml trinkbarer Weißwein",
+          "150g Zucker",
+          "4 Eidotter",
+          "2 ganze Eier"
+        ]
       }
     ],
     "schritte": [
