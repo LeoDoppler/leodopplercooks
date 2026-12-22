@@ -2738,7 +2738,8 @@
           "250 ml trinkbarer Weißwein",
           "150g Zucker",
           "4 Eidotter",
-          "2 ganze Eier"
+          "2 ganze Eier",
+          "1 BIO Zitrone"
         ]
       }
     ],
@@ -2746,7 +2747,12 @@
       {
         "titel": "Löffelbiskuit",
         "text": "Eier trennen; Eiweiß mit Salz und einem Teil des Zuckers steif schlagen, Eigelbe mit dem restlichen Zucker und Vanillezucker cremig rühren, Eischnee unterheben und das gesiebte Mehl samt Stärke behutsam unterziehen. Den Teig mit dem Spritzbeutel in Streifen auf Backpapier spritzen, zweimal bestäuben, bei Ober-/Unterhitze goldbraun backen und auf einem Gitter auskühlen lassen. 170-175 Grad für ca 8 Minuten."
+      },
+      {
+        "titel": "Weinchateau",
+        "text": "In einem Topf den Wein mit dem Zucker aufkochen, bis der Zucker aufgelöst ist. Die Eidotter und die ganzen Eier in einer Metallschüssel, die etwas größer ist als der Topf, mit dem Schneebesen glatt verrühren, langsam den Wein angießen und noch einmal verrühren. Im Topf Wasser zum Sieden bringen (auf keinen Fall sprudelnd kochen lassen!). Zitronenzeste dazu. Die Metallschüssel auf den Wassertopf stellen und die Masse mit dem Schneebesen so lange schlagen, bis sie sich um etwa das Doppelte vergrößert hat und dickschaumig ist. Auf einem Blech im vorgeheizten Backrohr bei 200 °C zirka 5 Minuten backen. Das Weinchateau mit Biskotten zum Tunken servieren."
       }
-    ]
+    ],
+    "tipp": "Zitrone am Ende darüberquetschen"
   }
 ]
