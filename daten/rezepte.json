@@ -2756,5 +2756,32 @@
       }
     ],
     "tipp": "Zitrone am Ende darüberquetschen"
+  },
+  {
+    "titel": "Fiaker Gulasch",
+    "teaser": "Mein Lieblingsgulasch :)",
+    "datum": "2026-12-24",
+    "hauptkategorie": "Österreichische Klassiker",
+    "gang": "Hauptgerichte",
+    "protein": "Rind",
+    "zeitkategorie": "Über 60 Min",
+    "zeit": "ca 4 Stunden",
+    "schwierigkeit": "Einfach",
+    "portionen": "4 Personen",
+    "serie": "Austrian Classics in under 60 seconds",
+    "zutaten": [
+      {
+        "gruppe": "Fiakergulasch",
+        "liste": [
+          "1 kg Rindergulasch (Schulter oder Wadschunken)",
+          "1 kg Gelbe Zwiebeln",
+          "2 El Edelsüßes Paprikapulver",
+          "1 Schuss Hesperidenessig",
+          "2 EL Tomatenmark",
+          "3 Knoblauchzehen",
+          "Frischer Majoran"
+        ]
+      }
+    ]
   }
 ]
