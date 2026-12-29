@@ -1073,7 +1073,7 @@
   {
     "titel": "Hascheehörnchen mit Häuptelsalat",
     "teaser": "Faschiertes, lang geschmort, mit Hörnchen vermischt. Dazu ein knackiger Häuptelsalat. Kindheit auf dem Teller.",
-    "datum": "2026-08-21",
+    "datum": "2026-12-30",
     "bild": "/bilder/IMG_7057.jpg",
     "hauptkategorie": "Österreichische Klassiker",
     "gang": "Hauptgerichte",
@@ -1094,7 +1094,8 @@
           "1 EL frischer Majoran",
           "1 EL Öl",
           "150 ml Jus oder Rindersuppe",
-          "Salz, Pfeffer"
+          "Salz, Pfeffer",
+          "1 Porree/Lauch"
         ]
       },
       {
@@ -1117,11 +1118,11 @@
     "schritte": [
       {
         "titel": "Schneiden",
-        "text": "Zwiebel, Knoblauch, Petersilie und Majoran fein hacken."
+        "text": "Lauch in Ringe, Zwiebel, Knoblauch, Petersilie und Majoran fein hacken."
       },
       {
         "titel": "Anbraten & köcheln",
-        "text": "Zwiebel und Knoblauch in Öl anbraten, Faschiertes dazu und krümelig braten. Salzen, pfeffern und mit Jus oder Suppe ablöschen. Köcheln lassen, so lange du Zeit hast."
+        "text": "Lauch in fett anschwitzen, Zwiebel und Knoblauch dazu, Faschiertes dazu und anrösten. Salzen, pfeffern und mit Jus oder Suppe ablöschen. Cartouche drauf, Köcheln lassen so lange du Zeit hast (30min-1.5h)."
       },
       {
         "titel": "Vermengen",
