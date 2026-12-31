@@ -1078,8 +1078,8 @@
     "hauptkategorie": "Österreichische Klassiker",
     "gang": "Hauptgerichte",
     "protein": "Rind",
-    "zeitkategorie": "30–60 Min",
-    "zeit": "ca. 45 Min",
+    "zeitkategorie": "Über 60 Min",
+    "zeit": "60-120 Min",
     "schwierigkeit": "Einfach",
     "portionen": "4 Personen",
     "serie": "Austrian Classics in under 60 seconds pt.7",
@@ -1091,7 +1091,7 @@
           "1 Zwiebel",
           "2 Knoblauchzehen",
           "½ Bund Petersilie",
-          "1 EL frischer Majoran",
+          "1 EL frischer Majoran oder getrocknet",
           "1 EL Öl",
           "150 ml Jus oder Rindersuppe",
           "Salz, Pfeffer",
@@ -1101,7 +1101,7 @@
       {
         "gruppe": "Für die Nudeln",
         "liste": [
-          "300 g Hörnchennudeln"
+          "400 g Hörnchennudeln"
         ]
       },
       {
