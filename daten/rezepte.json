@@ -2805,5 +2805,31 @@
         "text": "Beim Gulasch putzt man das Rindfleisch sauber, lässt die gallertigen Stellen aber dran, weil sie den Saft schön sämig machen, und schneidet Fleisch sowie Zwiebeln grob zurecht. Die brunoise geschnittenen Zwiebeln karmelisieren in heißem Schmalz auf kleiner Flamme ganz geduldig dahin – je länger, desto kräftiger wird die Basis. Danach kommen Paprikapulver, ein Spritzer Essig, Tomatenmark und Gewürze wie Knoblauch, Salz, Pfeffer und Majoran in den Topf. Alles pürieren und Fleisch dazu,  alles schmort mit knapp bedeckendem Wasser oder Rindssuppe zwei bis drei Stunden, wobei man zwischendurch immer wieder ein Schlückchen nachgießt und einkochen lässt.  parallel dazu ziehen die Würstel im heißen Wasser, die Eier anbraten in Butter zu Spiegeleiern und die Essiggurkerln werden fächerförmig eingeschnitten. Dazu kann man auch noch Serviettenknödel (siehe Rezept: Serviettenknödel) servieren"
       }
     ]
+  },
+  {
+    "titel": "Frittatensuppe",
+    "teaser": "Ein würdiger Start ins neue jahr",
+    "datum": "2027-01-01",
+    "hauptkategorie": "Österreichische Klassiker",
+    "gang": "Suppen & Eintöpfe",
+    "protein": "Rind",
+    "zeitkategorie": "Über 60 Min",
+    "zeit": "3-4 stunden",
+    "schwierigkeit": "Einfach",
+    "portionen": "4 personen",
+    "serie": "Austrian Classics in under 60 seconds",
+    "zutaten": [
+      {
+        "gruppe": "Suppe",
+        "liste": [
+          "1 Zwiebel",
+          "500g Schulterscherzel",
+          "500g Rinderknochen",
+          "300g Suppengemüse",
+          "Pfefferkörner, Lorbeerblätter",
+          "1 Liter Wasser"
+        ]
+      }
+    ]
   }
 ]
