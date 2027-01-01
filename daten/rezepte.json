@@ -2829,6 +2829,27 @@
           "Pfefferkörner, Lorbeerblätter",
           "1 Liter Wasser"
         ]
+      },
+      {
+        "gruppe": "Frittaten",
+        "liste": [
+          "250ml Milch",
+          "125g Mehl",
+          "2 Eier",
+          "Salz",
+          "1 Bund schnittlauch",
+          "20g Butterschmalz"
+        ]
+      }
+    ],
+    "schritte": [
+      {
+        "titel": "Suppe",
+        "text": "Eine Zwiebel mit Schale halbieren und ohne Fett kräftig anrösten, bis die Schnittflächen dunkelbraun sind – das bringt Farbe und Tiefe. Drei Viertel des Wurzelwerks grob schneiden, den Topf kalt ansetzen und alle Zutaten hineingeben.\n\nNach dem ersten Aufkochen die Hitze sofort drosseln und die Brühe mindestens zwei Stunden sanft ziehen lassen. Das restliche Viertel des Wurzelwerks fein würfeln und rund 15 Minuten vor dem Servieren in etwas abgeseihter Brühe bissfest garen, damit es Farbe und Form behält."
+      },
+      {
+        "titel": "Frittaten",
+        "text": "Mehl, Eier, Salz und einen Schuss Milch glatt rühren, dann die restliche Milch einarbeiten und den Teig kurz ruhen lassen. Den fein geschnittenen Schnittlauch unterheben und in einer leicht gefetteten Pfanne dünne, goldbraune Palatschinken ausbacken.\n\nNach dem Auskühlen die Palatschinken locker einrollen und in feine Streifen schneiden. Erst direkt beim Servieren in vorgewärmte Teller legen und mit der heißen Suppe übergießen."
       }
     ]
   }
